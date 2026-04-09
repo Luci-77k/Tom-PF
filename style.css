@@ -1,0 +1,40 @@
+body {
+  background-color: #efefef;
+}
+.card {
+  background-color: white;
+  width: 200px;
+  height: 400px;
+  margin: auto;
+  padding: 60px 30px;
+  border-radius: 12px;
+}
+
+.button {
+  background-color: blue;
+  border-radius: 6px;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  
+}
+
+.button:hover {
+  background-color: rgb(94, 94, 247);
+}
+.card h1, p, ul, li, div{
+  text-align: center;
+}
+
+div btn {
+  text-align: center;
+}
+.tom-img {
+  
+  border-radius: 50%;
+ /* size: 20px;*/
+}
+
+.img-div  {
+  text-align: center;
+}
